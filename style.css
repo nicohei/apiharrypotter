@@ -1,0 +1,13 @@
+.infoBox{
+    background-color: green;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    margin: 0px 350px;
+    padding-bottom: 70px;
+    border-radius: 10px;
+}
+.image{
+    margin: 20px;
+}
